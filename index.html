@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Programming Basics · William Luvianus</title>
+  <style>
+    :root { --bg:#f6f4ef; --text:#1a1a2e; --muted:#5f6272; --line:#e3e0d8; --accent:#2f4bd8; --soft:#e4e8fb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 64px 24px; }
+    main { max-width: 760px; margin: 0 auto; }
+    .tag { font-family: Consolas, Menlo, monospace; font-size: .8rem; color: var(--accent); letter-spacing: .08em; }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -.03em; margin: 10px 0 12px; }
+    p.lead { color: var(--muted); margin-bottom: 40px; }
+    ol { list-style: none; border-top: 1px solid var(--line); }
+    li a { display: grid; grid-template-columns: 44px 1fr auto; gap: 16px; align-items: baseline; padding: 18px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; transition: padding-left .2s; }
+    li a:hover { padding-left: 12px; }
+    li a:hover strong { color: var(--accent); }
+    .n { font-family: Consolas, Menlo, monospace; font-size: .8rem; color: var(--muted); }
+    small { display: block; color: var(--muted); }
+    .k { font-family: Consolas, Menlo, monospace; font-size: .75rem; color: var(--accent); background: var(--soft); padding: 3px 9px; border-radius: 99px; white-space: nowrap; }
+    footer { margin-top: 40px; font-size: .85rem; color: var(--muted); }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="tag">COURSEWORK · WEB PROGRAMMING</p>
+    <h1>Web Programming Basics</h1>
+    <p class="lead">Six small exercises from my web programming course: HTML/XHTML forms, CSS layout, and JavaScript control flow and validation. Click any item to open the live demo.</p>
+    <ol>
+      <li><a href="01-form-validation-inline/"><span class="n">01</span><span><strong>Contact form validation</strong><small>Validation with an inline script</small></span><span class="k">XHTML · JS</span></a></li>
+      <li><a href="02-form-validation-external-js/"><span class="n">02</span><span><strong>Contact form validation (external JS)</strong><small>Same form, logic moved to a separate script file</small></span><span class="k">HTML · JS</span></a></li>
+      <li><a href="03-if-else-internal/"><span class="n">03</span><span><strong>If-else demo</strong><small>Conditional logic with an internal script</small></span><span class="k">JS</span></a></li>
+      <li><a href="04-if-else-external/"><span class="n">04</span><span><strong>If-else demo (external JS)</strong><small>Conditional logic in an external script</small></span><span class="k">JS</span></a></li>
+      <li><a href="05-switch-case/"><span class="n">05</span><span><strong>Switch-case demo</strong><small>Branching with switch statements</small></span><span class="k">JS</span></a></li>
+      <li><a href="06-reservation-form/"><span class="n">06</span><span><strong>Reservation form</strong><small>Styled booking form with HTML and CSS</small></span><span class="k">HTML · CSS</span></a></li>
+    </ol>
+    <footer>Made by <a href="https://liamsdev.github.io">William Luvianus</a> · Informatics @ UAJY</footer>
+  </main>
+</body>
+</html>
